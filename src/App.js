@@ -4,15 +4,19 @@ function App() {
   return (
     <div className="App">
       <header className="App-header">
-        <h1>Welcome to React</h1>
-        <p>Edit <code>src/App.js</code> and save to reload.</p>
+        <img
+          src="/propeller-logo.svg"
+          className="App-logo"
+          alt="Propeller Aero"
+        />
+        <p>Explore Propeller DirtMate</p>
         <a
           className="App-link"
-          href="https://reactjs.org"
+          href="https://www.propelleraero.com/dirtmate/"
           target="_blank"
           rel="noopener noreferrer"
         >
-          Learn React
+          Visit DirtMate
         </a>
       </header>
     </div>
